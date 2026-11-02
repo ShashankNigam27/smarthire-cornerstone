@@ -1,0 +1,18 @@
+Backend Engineer
+
+We are looking for a Backend Engineer to build and scale the services behind our payments platform for small businesses across India.
+
+Responsibilities
+- Design, build and maintain RESTful APIs in Java and Spring Boot.
+- Model data in PostgreSQL and use Redis to cache hot paths and reduce latency.
+- Build event-driven services with Kafka for order and settlement workflows.
+- Containerise services with Docker and deploy them on AWS.
+- Own CI/CD pipelines so every change is tested and released safely.
+- Write unit testing and integration tests, and review code with the team.
+- Troubleshoot production issues on Linux and improve reliability.
+
+Requirements
+- 2+ years of experience building backend services.
+- Bachelor's degree in Computer Science, Information Technology, or a related field.
+- Strong Java, Spring Boot, REST APIs, PostgreSQL, Redis, Kafka, Docker, AWS and CI/CD skills.
+- Comfortable with Git and Linux, and with Testing at the unit and integration level.

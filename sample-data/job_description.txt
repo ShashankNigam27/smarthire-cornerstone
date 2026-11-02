@@ -1,0 +1,15 @@
+Senior Data Analyst
+
+We are looking for a Senior Data Analyst to own reporting and experimentation for our product teams.
+
+Responsibilities
+- Build and maintain dashboards in Power BI and communicate insights to stakeholders.
+- Write complex SQL and Python (pandas) to analyse product and customer data.
+- Design and analyse A/B tests, applying sound statistics.
+- Own data pipelines orchestrated in Airflow and deployed with Docker.
+- Partner with engineering and product managers in an Agile environment.
+
+Requirements
+- 4+ years of experience in analytics or data roles.
+- Bachelor's degree in Computer Science, Statistics, or a related field.
+- Strong Python, SQL, Power BI, Airflow, Docker, Statistics and A/B testing skills.

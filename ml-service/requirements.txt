@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pymupdf
+spacy
+scikit-learn
+python-multipart
+rapidocr-onnxruntime
+python-docx
+sentence-transformers

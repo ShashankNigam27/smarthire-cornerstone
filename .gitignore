@@ -1,0 +1,21 @@
+node_modules
+dist
+server/uploads
+ml-service/.venv
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+.env
+.env.*
+!.env.example
+.claude/
+coverage/
+.DS_Store
+
+# Presentation and poster material: personal and large, not part of the code
+poster-assets/
+text
+
+# Duplicate of uploads/Job4
+uploads/Job4 - Copy/

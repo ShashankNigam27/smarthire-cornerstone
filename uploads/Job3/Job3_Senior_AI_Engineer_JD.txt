@@ -1,0 +1,17 @@
+Senior AI Engineer
+
+We are looking for a Senior AI Engineer to design, train and ship machine learning and large language model systems that power search and document understanding for our customers.
+
+Responsibilities
+- Build and fine-tune deep learning and NLP models using Python, PyTorch and TensorFlow.
+- Design applications on large language models, including retrieval-augmented generation and evaluation.
+- Develop classical machine learning pipelines with scikit-learn for ranking and classification.
+- Serve models behind FastAPI services, packaged with Docker and run on Kubernetes in AWS.
+- Process large datasets with Spark and monitor model quality in production.
+- Mentor engineers, set technical direction and review research and code.
+
+Requirements
+- 5+ years of experience in applied machine learning or AI engineering.
+- Bachelor's or Master's degree in Computer Science, Artificial Intelligence, Mathematics, or a related field.
+- Strong Python, Machine Learning, Deep Learning, NLP, PyTorch, TensorFlow, scikit-learn, LLMs, FastAPI, Docker, Kubernetes, AWS and Spark skills.
+- Experience Mentoring engineers and shipping models with Git-based workflows.

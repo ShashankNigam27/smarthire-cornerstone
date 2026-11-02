@@ -1,0 +1,19 @@
+Software Development Engineer II (SDE-2)
+
+We are hiring an SDE-2 to design and own the services that power our logistics marketplace, working across product and platform teams.
+
+Responsibilities
+- Design and build scalable microservices in Java and Golang with well-defined REST APIs.
+- Own services end to end: design, coding, testing, deployment, monitoring and on-call.
+- Model data in PostgreSQL and MongoDB, and use Redis for caching.
+- Process high-volume events with Kafka and design for failure and retries.
+- Deploy containers with Docker on Kubernetes running on AWS, using CI/CD.
+- Lead design reviews, mentor junior engineers and raise the bar for code quality.
+- Work in an Agile team with product managers and solve ambiguous problems with sound judgement.
+
+Requirements
+- 4+ years of experience building production backend systems.
+- Bachelor's degree in Computer Science or a related field.
+- Strong Java, Golang, Python, REST APIs, PostgreSQL, MongoDB, Redis, Kafka, Docker, Kubernetes, AWS and CI/CD skills.
+- Strong Problem Solving and data structures and algorithms fundamentals.
+- Experience Mentoring engineers and working in Agile teams.
