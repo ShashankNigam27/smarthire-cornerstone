@@ -24,3 +24,8 @@ uploads/Job4 - Copy/
 ~$*
 ~WRL*.tmp
 *.tmp
+
+# Local only: private notes and test uploads
+PROGRESS.md
+EVALUATION_PREP.md
+uploads/
