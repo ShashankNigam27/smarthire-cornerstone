@@ -19,3 +19,8 @@ text
 
 # Duplicate of uploads/Job4
 uploads/Job4 - Copy/
+
+# Office lock and temp files
+~$*
+~WRL*.tmp
+*.tmp
